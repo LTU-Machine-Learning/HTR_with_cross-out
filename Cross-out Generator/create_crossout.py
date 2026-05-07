@@ -42,10 +42,10 @@ def verifyFile(strike_types, src_dir, dst_dir, img_name):
     if file_error > 0 :
         verifyFile(strike_types, src_dir, dst_dir, img_name)
 
-def get_file_names(xml_root, ext):
-    xml_files = glob.glob(os.path.join(xml_root, f"*.{ext}"))
-    xml_names = [os.path.splitext(os.path.basename(f))[0] for f in xml_files]
-    return xml_names
+def get_file_names(file_root, ext):
+    file_files = glob.glob(os.path.join(file_root, f"*.{ext}"))
+    file_names = [os.path.splitext(os.path.basename(f))[0] for f in file_files]
+    return file_names
 
 root_dir = "Sample_DATASET"
 split = "test"
